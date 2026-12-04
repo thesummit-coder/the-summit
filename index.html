@@ -2714,14 +2714,23 @@ button{
 .ranking-video-rank{font-size:58px;line-height:.9;font-weight:950;letter-spacing:-3px;color:#f4f7fb;text-shadow:0 0 30px rgba(63,145,255,.20);margin-bottom:6px}
 .ranking-video-name{font-size:25px;line-height:1;font-weight:950;letter-spacing:-.8px;margin-bottom:16px}
 .ranking-video-card{
-  width:70vw;
-  max-width:290px;
+  width:100%;
   max-height:min(67vh,540px);
-  margin:0 auto;
+  margin:0;
   align-self:center;
   text-align:left
 }
-.ranking-video-card .fighter-portrait{min-height:270px}
+.ranking-video-card .fighter-card{
+  width:80vw;
+  max-width:335px;
+  margin:0 auto 28px;
+}
+.ranking-video-card .fighter-portrait{
+  min-height:285px;
+}
+.ranking-video-card .fighter-portrait .portrait-mark{
+  display:block;
+}
 .ranking-video-fighter.rank-one .ranking-video-kicker{color:#ffe477}
 .ranking-video-fighter.rank-one .ranking-video-rank{color:#ffe477;text-shadow:0 0 34px rgba(255,216,74,.20)}
 .ranking-video-fighter.rank-one .ranking-video-card{border-color:#d6ad3a;box-shadow:0 22px 55px rgba(0,0,0,.34),0 0 34px rgba(255,216,74,.10)}
